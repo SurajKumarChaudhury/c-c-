@@ -1,0 +1,9 @@
+Here’s the short summary, Suraj 👇
+
+In C, when a function takes an array parameter like int A[], it actually receives a pointer to the first element.
+
+Arrays cannot be passed by value, only by address.
+
+The function must also take the array size (int n) separately.
+
+Since it’s call by address, the function can modify the original array elements.

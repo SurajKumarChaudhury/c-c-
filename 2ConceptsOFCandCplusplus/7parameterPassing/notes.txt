@@ -1,0 +1,105 @@
+Parameter Passing in C / C++
+
+Functions can receive values in different ways. The method used affects whether changes inside a function will modify the original variables.
+
+1. Pass by Value (C, C++)
+
+Definition:
+The function gets a copy of the actual parameters.
+Changes made inside the function do not affect the original variables.
+
+Characteristics:
+
+Default in C and C++.
+Safe because original data is not modified.
+Used when you only need data, not modification.
+
+Example (C):
+
+#include <stdio.h>
+
+void swap(int x, int y) {
+    int temp;
+    temp = x;
+    x = y;
+    y = temp;
+}
+
+int main() {
+    int a = 10, b = 20;
+    swap(a, b);  // passes copies
+    printf("%d %d", a, b);  // Output: 10 20 (no change)
+    return 0;
+}
+
+2. Call by Address (C, C++)
+
+Definition:
+Instead of values, the addresses of actual parameters are passed.
+The function works with pointers, so modifications affect the original variables.
+
+Characteristics:
+
+Actual variables can be changed.
+Useful for returning multiple values.
+Common in C because references are not available.
+
+Example (C):
+
+#include <stdio.h>
+
+void swap(int *x, int *y) {
+    int temp;
+    temp = *x;
+    *x = *y;
+    *y = temp;
+}
+
+int main() {
+    int a = 10, b = 20;
+    swap(&a, &b);  // pass addresses
+    printf("%d %d", a, b);  // Output: 20 10 (changed)
+    return 0;
+}
+
+3. Call by Reference (C++ only)
+
+Definition:
+Instead of passing values or addresses, references (aliases) of variables are passed.
+Function parameters directly refer to the original variables.
+
+Characteristics:
+
+Simpler and safer than pointers.
+Allows modifying actual parameters directly.
+Unique to C++, not available in pure C.
+
+Example (C++):
+
+#include <iostream>
+using namespace std;
+
+void swap(int &x, int &y) {
+    int temp;
+    temp = x;
+    x = y;
+    y = temp;
+}
+
+int main() {
+    int a = 10, b = 20;
+    swap(a, b);  // pass by reference
+    cout << a << " " << b;  // Output: 20 10 (changed)
+    return 0;
+}
+
+Summary Table
+Method	Language	Modifies Actual Parameters?	How Passed	Use Case
+Pass by Value	C / C++	❌ No	Copy	Safe, when no modification needed
+Call by Address	C / C++	✅ Yes	Pointers	When modification or multiple returns are required
+Call by Reference	C++ only	✅ Yes	Reference	Cleaner alternative to pointers
+
+⚡ Key takeaway:
+
+C supports Pass by Value and Call by Address.
+C++ supports all three: Pass by Value, Call by Address, and Call by Reference.

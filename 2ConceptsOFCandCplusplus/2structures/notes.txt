@@ -1,0 +1,54 @@
+Structures in C/C++ – Summary
+
+Definition:
+A structure is a user-defined data type that groups related data members (can be of different types) under one name. It is used to represent complex entities like rectangles, students, cards, etc.
+
+Example – Rectangle:
+
+struct Rectangle {
+    int length;
+    int breadth;
+};
+
+
+length and breadth define a rectangle.
+
+Memory is allocated only when a variable of this type is declared.
+
+Members are accessed and modified using the dot (.) operator.
+
+Initialization:
+
+Declaration only: struct Rectangle r;
+
+Declaration + initialization: struct Rectangle r = {10, 5};
+
+Size and Padding:
+
+The size of a structure = total memory of all members + padding bytes added for memory alignment.
+
+Example: Adding a char may increase the total size due to padding.
+
+Other Examples:
+
+Complex Number: struct Complex { int real; int img; };
+
+Student: struct Student { int rollNo; char name[25]; char dept[10]; char address[50]; };
+
+Playing Card: struct Card { int face; int shape; int color; };
+
+Can create array of structures for multiple cards.
+
+Access members: deck[0].face, deck[0].shape.
+
+Key Points:
+
+Structures allow grouping related data.
+
+Members accessed using dot operator.
+
+Arrays of structures are useful for multiple objects.
+
+Memory allocation happens when a variable is declared.
+
+Later, pointers and functions with structures can be used for advanced operations.

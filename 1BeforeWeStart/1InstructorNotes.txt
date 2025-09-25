@@ -1,0 +1,10 @@
+Summary:
+
+The course covers about 45 hours, so you need to spend extra time outside the videos to learn effectively.
+It’s recommended to study at least 2 hours per day to complete the course within a month.
+Watch the whiteboard sessions, prepare notes if needed, and try coding yourself by pausing or after finishing the video.
+If you face difficulties, you can watch coding videos and refer to the PDF with full programs to verify your work.
+A video on time and space complexity is available at the start – it’s important, and you should practice doing the analysis yourself.
+Asymptotic notations (Big O, Omega, Theta) are covered but are optional since they can confuse students. The course focuses more on understanding concepts easily without using these notations everywhere.
+If you have any difficulty, you can ask questions or send screenshots in the Q&A section, and support will be provided.
+The instructor encourages you to start learning and enjoy the Data Structures course.

@@ -1,0 +1,14 @@
+✅ Short Summary of the Video Content:
+
+This section revises important C and C++ concepts needed for the Data Structures course.
+
+The course is mainly in C, but examples in C++ are also shown. Knowing C is sufficient.
+
+Topics covered in this revision:
+
+Arrays – a collection of similar elements, declaration, initialization, and accessing using loops.
+Structures, pointers, references, parameter passing, classes, constructors, templates – important for implementation.
+It explains where arrays are stored in memory (in the stack).
+The goal is to make students familiar with these concepts so they can easily understand the rest of the course.
+Students already familiar with C++ should review this to understand the programming style used.
+The array topic will be covered in depth in later videos.

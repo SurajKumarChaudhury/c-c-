@@ -1,0 +1,29 @@
+A function in C is a block of code that performs a specific task. It helps in modularity, reusability, and better program organization.
+
+Types of Functions:
+Library functions → predefined (e.g., printf(), scanf(), sqrt()).
+User-defined functions → created by the programmer.
+
+General Syntax:
+
+return_type function_name(parameters) {
+    // function body
+}
+
+
+Example:
+
+#include <stdio.h>
+
+int add(int a, int b) {   // function definition
+    return a + b;
+}
+
+int main() {
+    int sum = add(5, 3);  // function call
+    printf("Sum = %d", sum);
+    return 0;
+}
+
+
+Here, 5 and 3 are arguments, and a, b are parameters.

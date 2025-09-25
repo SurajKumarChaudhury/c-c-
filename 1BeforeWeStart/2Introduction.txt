@@ -1,0 +1,94 @@
+✅ Course Contents
+
+Topics covered:
+
+Arrays
+Matrices
+Linked List
+Stack
+Queue
+Trees
+Graph
+Hashing
+Recursion
+Sorting
+
+✅ What are Data Structures?
+
+A program is a set of instructions that perform operations on data.
+Data must be organized efficiently in memory during execution → this organization is called data structure.
+
+Memory components:
+CPU → executes instructions.
+Main memory → stores code & data.
+Arrangement of data depends on program requirements → choose appropriate data structure accordingly.
+
+✅ Types of Data Structures
+
+Physical Data Structures
+Define how data is stored in memory.
+Example: Arrays, Matrices → built-in in languages like C, C++, Java.
+
+Logical Data Structures
+Define how data is utilized and processed.
+Example: Linked List, Stack, Queue → implemented by users in most cases.
+
+✅ Why Study Data Structures?
+
+Essential for:
+Academic purposes → computer science, engineering students.
+Industry → application development.
+Without data structures → cannot efficiently develop programs.
+
+✅ Levels of Understanding
+
+Level 1:
+
+Know what data structures are and basic usage.
+
+Level 2:
+
+Know internal working and how operations are performed.
+Able to analyze using time & space complexity.
+
+Level 3:
+
+Know everything in-depth.
+Write and program data structures from scratch → requires programming practice.
+This course covers Level 3, teaching both analysis and coding from scratch.
+
+✅ Programming Language for Data Structures
+
+Any language can be used → depends on user’s knowledge.
+Languages like C++, Java, Python have built-in data structures → only usage knowledge required.
+In C → data structures are not built-in → must be implemented manually → perfect for learning.
+
+✅ Why C Language is Used in this Course?
+
+C has no built-in data structures → ideal for learning implementation.
+Every operation is written from scratch → deeper understanding.
+Functions are global → easier to learn procedural concepts.
+Applicable to C++, Java, C# → syntax differences aside, concepts remain same.
+
+✅ Course Structure
+
+Starts with a section covering essential features of C & C++ → brush-up recommended.
+Sorting techniques like Bubble Sort, Selection Sort, Insertion Sort → explained with implementation and analysis.
+Recursion is taught in depth → simplified for better understanding.
+
+✅ Importance of Recursion
+
+Recursion is vital in problem-solving → mathematical problems mostly use recursion.
+Programming is different from problem-solving → must distinguish between them.
+Recursion helps solve problems → can later be converted into loops.
+Understanding recursion is key to solving complex problems.
+
+✅ Algorithms vs Data Structures
+
+This course focuses on algorithms applied on data structures, not large-scale algorithms used by companies like Google or Facebook.
+For broader algorithm studies → separate resources (YouTube, etc.) are available.
+
+✅ Next Steps
+
+Next video covers essential features of C & C++ required for this course.
+If already familiar → skip and proceed.

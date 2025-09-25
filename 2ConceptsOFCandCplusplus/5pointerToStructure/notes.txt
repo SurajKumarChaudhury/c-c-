@@ -1,0 +1,62 @@
+Pointer to a Structure in C
+✅ Syntax – 1: Pointer to an existing structure variable (stack memory)
+
+When the structure variable already exists, we can create a pointer pointing to it.
+
+#include <stdio.h>
+
+struct Rectangle {
+    int length;
+    int breadth;
+};
+
+int main() {
+    struct Rectangle r = {10, 5};     // existing object
+    struct Rectangle *p = &r;         // pointer to structure
+
+    r.length = 15;        // using variable
+    p->length = 20;       // using pointer (arrow operator)
+    (*p).breadth = 25;    // alternate syntax
+
+    printf("Length = %d, Breadth = %d\n", r.length, r.breadth);
+    return 0;
+}
+
+
+Note:
+
+p->length is shorthand for (*p).length.
+
+✅ Syntax – 2: Dynamically creating structure object in heap
+
+We can also create a structure object dynamically in heap using malloc().
+
+#include <stdio.h>
+#include <stdlib.h>   // for malloc()
+
+struct Rectangle {
+    int length;
+    int breadth;
+};
+
+int main() {
+    struct Rectangle *p;
+
+    // allocate memory for structure in heap
+    p = (struct Rectangle *) malloc(sizeof(struct Rectangle));
+
+    p->length = 10;
+    p->breadth = 5;
+
+    printf("Length = %d, Breadth = %d\n", p->length, p->breadth);
+
+    free(p);  // always free allocated memory
+    return 0;
+}
+
+
+👉 Key points:
+
+Use . (dot operator) when accessing via structure variable.
+Use -> (arrow operator) when accessing via structure pointer.
+Always free heap memory allocated with malloc().

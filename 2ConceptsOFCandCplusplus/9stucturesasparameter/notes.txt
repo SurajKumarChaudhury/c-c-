@@ -1,0 +1,76 @@
+Structure as Parameter
+
+A structure can be passed to functions in three ways:
+
+1. Call by Value
+
+A copy of the structure is made.
+Changes inside the function do not affect the original structure.
+
+#include <stdio.h>
+struct Rectangle {
+    int length;
+    int breadth;
+};
+
+int area(struct Rectangle r1) {
+    return r1.length * r1.breadth;
+}
+
+int main() {
+    struct Rectangle r = {10, 5};
+    printf("Area = %d\n", area(r));  // Copy is passed
+    return 0;
+}
+
+2. Call by Reference (C++ only)
+
+Use & in parameters.
+No copy is made, changes affect the original structure.
+
+#include <iostream>
+using namespace std;
+
+struct Rectangle {
+    int length;
+    int breadth;
+};
+
+int area(struct Rectangle &r1) {
+    return r1.length * r1.breadth;
+}
+
+int main() {
+    struct Rectangle r = {10, 5};
+    cout << "Area = " << area(r) << endl;  // Reference is passed
+    return 0;
+}
+
+3. Call by Address
+
+A pointer to the structure is passed.
+Changes through -> operator modify the actual structure.
+
+#include <stdio.h>
+struct Rectangle {
+    int length;
+    int breadth;
+};
+
+void changeLength(struct Rectangle *p, int l) {
+    p->length = l;   // modifies actual variable
+}
+
+int main() {
+    struct Rectangle r = {10, 5};
+    changeLength(&r, 20);
+    printf("Length = %d, Breadth = %d\n", r.length, r.breadth);
+    return 0;
+}
+
+Key Points
+
+Call by Value → copy made, original unchanged.
+Call by Reference (C++) → no copy, original changes.
+Call by Address → pointer used, original changes.
+Arrays can be passed by value only if inside a structure; otherwise, they are always passed by address.
